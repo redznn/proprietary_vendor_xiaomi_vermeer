@@ -699,6 +699,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/vermeer/proprietary/odm/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigsecure.bin \
     vendor/xiaomi/vermeer/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
     vendor/xiaomi/vermeer/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
+    vendor/xiaomi/vermeer/proprietary/recovery/root/system/etc/vermeer-thp/libtensorflowlite_touch_c.so:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/vermeer-thp/libtensorflowlite_touch_c.so \
+    vendor/xiaomi/vermeer/proprietary/recovery/root/system/etc/vermeer-thp/libtouchreport.so:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/vermeer-thp/libtouchreport.so \
+    vendor/xiaomi/vermeer/proprietary/recovery/root/system/etc/vermeer-thp/libtouchsensor.so:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/vermeer-thp/libtouchsensor.so \
+    vendor/xiaomi/vermeer/proprietary/recovery/root/system/etc/vermeer-thp/vermeer_thp_config.ini:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/vermeer-thp/vermeer_thp_config.ini \
     vendor/xiaomi/vermeer/proprietary/vendor/etc/acdbdata/kalama_mtp/Tutu_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/Tutu_acdb_cal.acdb \
     vendor/xiaomi/vermeer/proprietary/vendor/etc/acdbdata/kalama_mtp/Tutu_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/Tutu_workspaceFileXml.qwsp \
     vendor/xiaomi/vermeer/proprietary/vendor/etc/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
